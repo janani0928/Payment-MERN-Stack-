@@ -1,7 +1,7 @@
 require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
-const RunServer = require('./Database/Connection');
+const RunServer = require('./database/connection');
 const productRoutes = require("./routes/productRoutes");
 const paymentRoutes = require("./routes/paymentroutes");
 
